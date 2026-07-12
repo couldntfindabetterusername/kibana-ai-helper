@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment — never commit secrets
+server/.env
+.env
+
+# macOS artefacts
+.DS_Store
+**/.DS_Store
+__MACOSX/
+Archive.zip
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Claude Code local settings
+.claude/
+
+# Build output
+client/build/
